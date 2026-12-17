@@ -1,4 +1,4 @@
-# ⚡ EnerTrack — Energy Audit Management & Tracking System for Small Businesses
+# ⚡ EnergyTrack — Energy Audit Management & Tracking System for Small Businesses
 
 Full-stack (MERN) project for **SDG 7 – Affordable & Clean Energy, Target 7.3 (Double the improvement in energy efficiency)**.
 Small businesses request and schedule energy audits and follow each audit's status to completion **in real time**.
